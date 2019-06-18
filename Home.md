@@ -1,5 +1,3 @@
-# Usage Instructions
-
 ## What are these files?
 
 This template repo is a boilerplate set of files for WordPress themes, for use in projects created by UCF Communications and Marketing (specifically, UCF Web Communications/Webcom).  It includes an opinionated set of build tool and linter configurations for rapid development of minified, optimized theme assets that follow our team's code standards.

@@ -1,0 +1,1 @@
+TODO copy over theme setup instructions from CM-Project-Templates
